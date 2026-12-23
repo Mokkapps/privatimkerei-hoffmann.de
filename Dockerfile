@@ -35,9 +35,11 @@ RUN --mount=type=cache,id=nuxt-pnpm-26,target=/pnpm/store,sharing=locked \
 
 FROM node:${NODE_VERSION}-bookworm-slim AS runtime
 WORKDIR /app
+# The server runs directly on Node. Keep npm and its bundled tar out of the runtime.
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates curl libatomic1 \
     && rm -rf /var/lib/apt/lists/* \
+    && rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx \
     && mkdir -p /app/.data \
     && chown node:node /app /app/.data
 ENV NODE_ENV=production \
