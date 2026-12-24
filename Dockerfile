@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # Match the repository's Node and packageManager versions.
-ARG NODE_VERSION=26.13.0
+ARG NODE_VERSION=26.15.1
 FROM node:${NODE_VERSION}-bookworm-slim AS build
 WORKDIR /app
 RUN apt-get update \
@@ -37,6 +37,7 @@ FROM node:${NODE_VERSION}-bookworm-slim AS runtime
 WORKDIR /app
 # The server runs directly on Node. Keep npm and its bundled tar out of the runtime.
 RUN apt-get update \
+    && apt-get upgrade -y \
     && apt-get install -y --no-install-recommends ca-certificates curl libatomic1 \
     && rm -rf /var/lib/apt/lists/* \
     && rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx \
