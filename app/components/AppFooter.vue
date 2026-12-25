@@ -13,7 +13,7 @@ const links = [
   <footer class="border-t border-white/10 bg-forest-800 text-[15px] text-forest-300 dark:bg-forest-900">
     <UContainer class="flex flex-wrap items-center justify-between gap-x-7 gap-y-4 py-7">
       <div class="grid gap-1">
-        <p>Copyright © {{ new Date().getFullYear() }} {{ siteMetadata.title }}</p>
+        <p>© {{ siteMetadata.title }}</p>
         <p>
           Seite erstellt von
           <NuxtLink

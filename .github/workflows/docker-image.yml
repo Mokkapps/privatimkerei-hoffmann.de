@@ -26,7 +26,7 @@ jobs:
       - name: Verify production runtime
         env:
           SMOKE_PATHS: '["/","/llms.txt"]'
-          EXPECTED_APP_TEXT: 'Hoffmann'
+          EXPECTED_APP_TEXT: Hoffmann
         run: |
           docker exec -i -e SMOKE_PATHS="$SMOKE_PATHS" -e EXPECTED_APP_TEXT="$EXPECTED_APP_TEXT" nuxt-image-test node --input-type=module < scripts/check-docker-image.mjs
       - name: Container logs

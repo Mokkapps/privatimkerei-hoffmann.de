@@ -66,7 +66,11 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: calc(var(--ui-header-height) + 1rem);
+  }
+
+  /* Beim Schließen des Menüs darf der Fokus im Header den Ankersprung nicht abbrechen. */
+  main :where([id], :focus) {
+    scroll-margin-top: calc(var(--ui-header-height) + 1rem);
   }
 
   @media (prefers-reduced-motion: reduce) {

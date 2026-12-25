@@ -31,10 +31,7 @@ const items: Array<AccordionItem> = [
           Bei unserem Hobby lernen wir immer wieder etwas über Bienen und Honig dazu. Hier teilen wir unsere Erfahrungen und beantworten häufige Fragen.
         </p>
         <NuxtImg
-          :placeholder="[24, 24, 40, 3]"
-          placeholder-class="blur-sm"
           :src="images.wissen.konsistenz"
-          :provider="images.wissen.konsistenz.startsWith('/photos/') ? 'ipx' : 'twicpics'"
           alt="Flüssiger und cremiger Honig in Gläsern"
           loading="lazy"
           sizes="lg:440px"
@@ -67,19 +64,7 @@ const items: Array<AccordionItem> = [
 
         <template #varroa-body>
           <p>
-            Gesunde Bienen sind die Grundlage für guten Honig. Deshalb legen wir großen Wert auf eine artgerechte Haltung und einen verantwortungsvollen Umgang mit unseren Völkern – ganz ohne den Einsatz von Medikamenten.
-          </p>
-          <p>Zum Schutz vor der Varroa-Milbe setzen wir ausschließlich auf biologische Säuren:</p>
-          <ul class="list-disc space-y-1 pl-5.5">
-            <li>Ameisensäure</li>
-            <li>Milchsäure</li>
-            <li>Oxalsäure</li>
-          </ul>
-          <p>
-            Diese Säuren sind für die Milben tödlich, werden von den Bienen bei korrekter Handhabung aber gut vertragen. So bleiben unsere Völker vital und leistungsfähig – Jahr für Jahr.
-          </p>
-          <p class="font-semibold text-highlighted">
-            Der Einsatz von Medikamenten findet bei uns generell nicht statt.
+            Gegen die Varroa-Milbe behandeln wir unsere Bienenvölker ausschließlich mit organischen Säuren. Dafür verwenden wir je nach Behandlung Ameisensäure, Milchsäure oder Oxalsäure.
           </p>
         </template>
 

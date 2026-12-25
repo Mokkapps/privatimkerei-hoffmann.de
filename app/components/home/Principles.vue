@@ -23,13 +23,10 @@ const acids = ['Ameisensäure', 'Milchsäure', 'Oxalsäure']
       <div class="grid gap-4 lg:grid-cols-12 lg:auto-rows-[minmax(250px,auto)]">
         <article class="relative min-h-110 overflow-hidden rounded-3xl lg:col-span-7 lg:row-span-2 lg:min-h-130">
           <NuxtImg
-            :placeholder="[24, 24, 40, 3]"
-            placeholder-class="blur-sm"
             :src="images.bees"
-            :provider="images.bees.startsWith('/photos/') ? 'ipx' : 'twicpics'"
             alt="Bienen am Einflugloch eines Bienenstocks"
             loading="lazy"
-            sizes="100vw lg:700px"
+            sizes="xs:100vw lg:700px"
             class="absolute inset-0 size-full object-cover"
           />
           <div class="absolute inset-0 bg-linear-to-b from-black/0 from-35% to-black/75" />
@@ -45,20 +42,17 @@ const acids = ['Ameisensäure', 'Milchsäure', 'Oxalsäure']
               Gesunde, vitale Bienen
             </h3>
             <p class="max-w-[30em] text-[17px] text-white/85">
-              Gegen die Varroa-Milbe setzen wir ausschließlich biologische Säuren ein. Medikamente verwenden wir grundsätzlich nicht.
+              Gegen die Varroa-Milbe setzen wir ausschließlich organische Säuren ein.
             </p>
           </div>
         </article>
 
         <article class="relative min-h-80 overflow-hidden rounded-3xl lg:col-span-5">
           <NuxtImg
-            :placeholder="[24, 24, 40, 3]"
-            placeholder-class="blur-sm"
             :src="images.gallery.honigernte"
-            :provider="images.gallery.honigernte.startsWith('/photos/') ? 'ipx' : 'twicpics'"
             alt="Imkerin zeigt eine verdeckelte Honigwabe"
             loading="lazy"
-            sizes="100vw lg:500px"
+            sizes="xs:100vw lg:500px"
             class="absolute inset-0 size-full object-cover"
           />
           <div class="absolute inset-0 bg-linear-to-b from-black/0 from-35% to-black/75" />

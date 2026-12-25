@@ -47,9 +47,6 @@ export default defineNuxtConfig({
   },
 
   image: {
-    domains: ['mokkapps.twic.pics'],
-    ipx: {},
-    provider: 'twicpics',
     screens: {
       '2xl': 1536,
       'lg': 1024,
@@ -58,9 +55,6 @@ export default defineNuxtConfig({
       'xl': 1280,
       'xs': 320,
       'xxl': 1536,
-    },
-    twicpics: {
-      baseURL: siteMetadata.twicPicsBaseUrl,
     },
   },
 
@@ -120,6 +114,16 @@ export default defineNuxtConfig({
     },
   },
 
+  ogImage: {
+    enabled: false,
+  },
+
+  routeRules: {
+    '/': { prerender: true },
+    '/datenschutz': { prerender: true },
+    '/impressum': { prerender: true },
+  },
+
   schemaOrg: {
     identity: defineLocalBusiness({
       address: {
@@ -143,7 +147,7 @@ export default defineNuxtConfig({
         },
         'name': location.name,
       })),
-      logo: `${siteMetadata.twicPicsBaseUrl}${images.logo}`,
+      logo: `${siteMetadata.url}${images.logo}`,
       name: siteMetadata.title,
       sameAs: [siteMetadata.instagramUrl],
       telephone: siteMetadata.phone,

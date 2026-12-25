@@ -12,18 +12,24 @@ const sections = [
 ] as const
 
 const route = useRoute()
-const nuxtApp = useNuxtApp()
-const { activeHeadings, updateHeadings } = useScrollspy()
+const { updateHeadings, visibleHeadings } = useScrollspy()
 
 const activeSection = computed(() => {
   if (route.path !== '/') {
     return undefined
   }
-  return [...sections].reverse().find(section => activeHeadings.value.includes(section.id))?.id
+  return sections.findLast(section => visibleHeadings.value.includes(section.id))?.id
 })
 
 const menuItems = computed<Array<DropdownMenuItem>>(() => [
-  ...sections.map(section => ({ label: section.label, to: `/#${section.id}` })),
+  ...sections.map(section => ({
+    'active': activeSection.value === section.id,
+    'aria-current': activeSection.value === section.id
+      ? 'location'
+      : undefined,
+    'label': section.label,
+    'to': `/#${section.id}`,
+  })),
   { icon: 'i-heroicons-phone', label: `Anrufen: ${siteMetadata.phoneDisplay}`, to: siteMetadata.phoneHref },
 ])
 
@@ -42,7 +48,7 @@ onBeforeUnmount(() => {
   window.removeEventListener('scroll', onScroll)
 })
 
-nuxtApp.hooks.hookOnce('page:finish', () => {
+useRuntimeHook('page:finish', () => {
   updateHeadings(
     sections
       .map(section => document.querySelector(`#${section.id}`))
@@ -62,12 +68,10 @@ nuxtApp.hooks.hookOnce('page:finish', () => {
         class="mr-auto flex min-w-0 items-center gap-2.5 sm:gap-3"
       >
         <NuxtImg
-          :placeholder="[24, 24, 40, 3]"
-          placeholder-class="blur-sm"
           :src="images.logo"
           alt=""
-          width="84"
-          height="84"
+          width="42"
+          height="42"
           class="size-9 shrink-0 rounded-full sm:size-10.5"
         />
         <span class="font-display text-[17px] leading-tight font-bold tracking-[-0.02em] whitespace-nowrap text-highlighted sm:text-[19px]">
@@ -86,6 +90,7 @@ nuxtApp.hooks.hookOnce('page:finish', () => {
           v-for="section in sections"
           :key="section.id"
           :to="`/#${section.id}`"
+          :aria-current-value="activeSection === section.id ? 'location' : 'false'"
           class="rounded-full px-3.5 py-2.5 text-base font-medium transition-colors hover:bg-muted hover:text-highlighted"
           :class="activeSection === section.id ? 'bg-muted text-highlighted' : 'text-muted'"
         >

@@ -50,13 +50,10 @@ const galleryImages = [
           :class="image.class"
         >
           <NuxtImg
-            :placeholder="[24, 24, 40, 3]"
-            placeholder-class="blur-sm"
             :src="image.src"
-            :provider="image.src.startsWith('/photos/') ? 'ipx' : 'twicpics'"
             :alt="image.alt"
             loading="lazy"
-            sizes="100vw md:50vw lg:600px"
+            sizes="xs:100vw md:50vw lg:600px"
             class="size-full object-cover transition-transform duration-500 group-hover:scale-[1.03] motion-reduce:transition-none"
           />
           <figcaption class="absolute right-3 bottom-3 left-3 text-sm font-semibold text-white [text-shadow:0_1px_8px_rgb(0_0_0/0.6)]">
