@@ -71,7 +71,7 @@ const steps = [
       </ol>
 
       <p class="mt-6 text-center text-sm text-muted">
-        Alle Preise inkl. MwSt. Verfügbarkeit je nach Saison und Ernte – fragen Sie gerne unverbindlich an.
+        * Als Kleinunternehmer gemäß § 19 UStG berechnen wir keine Umsatzsteuer und weisen sie nicht aus. Verfügbarkeit je nach Saison und Ernte, fragen Sie gerne unverbindlich an.
       </p>
     </UContainer>
   </section>

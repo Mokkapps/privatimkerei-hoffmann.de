@@ -1,10 +1,13 @@
 <script setup lang="ts">
-import { products } from '~/data/products'
+import { formatPrice, products } from '~/data/products'
 import siteMetadata from '~/siteMetadata'
 
+const honey = products[0]!.variants[0]!
+const description = `Honig und Bienenwachstücher direkt vom Imker. Abholung nach Absprache in Prackenbach und Rattenberg, ${honey.label} Honig für ${formatPrice(honey.price)}. Familienimkerei seit ${siteMetadata.foundingYear}.`
+
 useSeoMeta({
-  description: siteMetadata.description,
-  ogDescription: siteMetadata.description,
+  description,
+  ogDescription: description,
   title: 'Honig vom Imker im Bayerischen Wald',
 })
 
@@ -27,9 +30,9 @@ useSchemaOrg([
 <template>
   <div>
     <HomeHero />
-    <HomeFacts />
-    <HomePrinciples />
     <HomeProducts />
+    <HomePrinciples />
+    <HomeFacts />
     <HomeFamily />
     <HomeKnowledge />
     <HomeGallery />

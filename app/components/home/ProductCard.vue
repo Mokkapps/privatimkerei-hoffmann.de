@@ -11,10 +11,6 @@ const selectedIndex = ref(0)
 const hasVariantChoice = computed(() => props.product.variants.length > 1)
 const selectedVariant = computed(() => props.product.variants[selectedIndex.value]!)
 
-const priceCaption = computed(() => hasVariantChoice.value
-  ? 'inkl. MwSt.'
-  : `${selectedVariant.value.label}, inkl. MwSt.`)
-
 const inquiryHref = computed(() => {
   const subject = hasVariantChoice.value
     ? `Anfrage: ${props.product.name} – ${selectedVariant.value.label}`
@@ -68,7 +64,7 @@ const inquiryHref = computed(() => {
           :id="`${product.id}-variant-label`"
           class="text-[15px] text-muted"
         >
-          Größe: <strong class="font-semibold text-highlighted">{{ selectedVariant.label }}</strong>
+          Größe wählen
         </span>
         <div
           role="group"
@@ -95,11 +91,12 @@ const inquiryHref = computed(() => {
             {{ formatPrice(selectedVariant.price) }}
           </p>
           <p class="mt-1.5 text-[15px] text-muted">
-            {{ priceCaption }}
+            {{ selectedVariant.label }}*
           </p>
         </div>
         <a
           :href="inquiryHref"
+          :data-product="product.name"
           class="btn btn-primary min-h-12 px-5"
         >
           Anfragen

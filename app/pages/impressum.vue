@@ -2,7 +2,7 @@
 const value = await queryCollection('pages').path('/pages/imprint').first()
 
 useSeoMeta({
-  description: 'Impressum der Privatimkerei Hoffmann – Angaben gemäß § 5 TMG, Kontakt und Haftungshinweise.',
+  description: 'Impressum der Privatimkerei Hoffmann – Angaben gemäß § 5 DDG, Kontakt und Haftungshinweise.',
   robots: 'noindex, follow',
   title: 'Impressum',
 })
