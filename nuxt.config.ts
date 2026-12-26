@@ -75,7 +75,7 @@ export default defineNuxtConfig({
             title: 'Startseite',
           },
           {
-            description: 'Angaben gemäß § 5 TMG',
+            description: 'Angaben gemäß § 5 DDG',
             href: '/impressum',
             title: 'Impressum',
           },

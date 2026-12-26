@@ -20,7 +20,6 @@ ARG NUXT_PUBLIC_BASE_URL=http://localhost:80
 ARG SOURCE_COMMIT
 ENV NITRO_PRESET=node-server
 RUN --mount=type=cache,id=nuxt-pnpm-26,target=/pnpm/store,sharing=locked \
-    --mount=type=secret,id=NUXT_PUBLIC_GOOGLE_MAPS_API_KEY \
     --mount=type=secret,id=NUXT_PUBLIC_UMAMI_HOST \
     --mount=type=secret,id=NUXT_PUBLIC_UMAMI_ID \
     --mount=type=secret,id=SOURCE_COMMIT \

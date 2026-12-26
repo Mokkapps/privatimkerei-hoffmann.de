@@ -28,15 +28,6 @@ Deutschland
 Telefon: +49 151 41257551
 E-Mail: [kontakt@privatimkerei-hoffmann.de](mailto:kontakt@privatimkerei-hoffmann.de)
 
-Datenschutzbeauftragter beim Anbieter ist:
-
-Michael Hoffmann\
-Siegersdorf 18\
-94371 Rattenberg\
-Deutschland
-
-E-Mail: [kontakt@privatimkerei-hoffmann.de](mailto:kontakt@privatimkerei-hoffmann.de)
-
 ### II. Rechte der Nutzer und Betroffenen
 
 Mit Blick auf die nachfolgend noch näher beschriebene Datenverarbeitung haben die Nutzer und Betroffenen das Recht
@@ -57,7 +48,7 @@ Ihre bei Nutzung unseres Internetauftritts verarbeiteten Daten werden gelöscht 
 
 #### Kontaktanfragen / Kontaktmöglichkeit
 
-Sofern Sie per Kontaktformular oder E-Mail mit uns in Kontakt treten, werden die dabei von Ihnen angegebenen Daten zur Bearbeitung Ihrer Anfrage genutzt. Die Angabe der Daten ist zur Bearbeitung und Beantwortung Ihre Anfrage erforderlich - ohne deren Bereitstellung können wir Ihre Anfrage nicht oder allenfalls eingeschränkt beantworten.
+Sofern Sie per Telefon oder E-Mail mit uns in Kontakt treten, werden die dabei von Ihnen angegebenen Daten zur Bearbeitung Ihrer Anfrage genutzt. Die Angabe der Daten ist zur Bearbeitung und Beantwortung Ihrer Anfrage erforderlich - ohne deren Bereitstellung können wir Ihre Anfrage nicht oder allenfalls eingeschränkt beantworten.
 
 Rechtsgrundlage für diese Verarbeitung ist Art. 6 Abs. 1 lit. b) DSGVO.
 
@@ -66,5 +57,9 @@ Ihre Daten werden gelöscht, sofern Ihre Anfrage abschließend beantwortet worde
 #### Analytics
 
 Nutzungs- und nutzerbezogene Informationen, wie bspw. Browser, Betriebssystem, Ort, Zeit oder Häufigkeit des Besuchs unseres Internetauftritts, werden an einen eigenen Server in Deutschland übertragen und dort gespeichert.
+
+Außerdem erfassen wir, ob Links zu Telefon, E-Mail, Produktanfrage, Routenplanung oder Instagram angeklickt werden. So sehen wir, ob unser Internetauftritt bei der Kontaktaufnahme hilft. Den Inhalt von Anrufen oder E-Mails erfassen wir dabei nicht, und wir setzen dafür keine Cookies.
+
+Rechtsgrundlage für diese Verarbeitung ist Art. 6 Abs. 1 lit. f) DSGVO. Unser berechtigtes Interesse liegt in der Verbesserung unseres Internetauftritts.
 
 [Muster-Datenschutzerklärung](https://www.ratgeberrecht.eu/leistungen/muster-datenschutzerklaerung.html) der [Anwaltskanzlei Weiß & Partner](https://www.ratgeberrecht.eu/)

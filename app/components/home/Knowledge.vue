@@ -87,7 +87,7 @@ const items: Array<AccordionItem> = [
 
         <template #honigschleuder-body>
           <p>
-            Für ein Glas Honig fliegt eine Biene im Schnitt dreimal um die Welt. Jede Sammlerin besucht Hunderte von Blüten, nimmt den Nektar auf und übergibt ihn im Stock den Stockbienen. Diese reduzieren den Wassergehalt, reichern den Saft mit körpereigenen Enzymen an und lagern ihn als Wintervorrat in den Waben ein.
+            Für ein 500-g-Glas Honig legen die Bienen eines Volkes zusammen rund 120.000 Kilometer zurück, das ist etwa dreimal um die Erde. Jede Sammlerin besucht Hunderte von Blüten, nimmt den Nektar auf und übergibt ihn im Stock den Stockbienen. Diese reduzieren den Wassergehalt, reichern den Saft mit körpereigenen Enzymen an und lagern ihn als Wintervorrat in den Waben ein.
           </p>
           <p>
             Wir entnehmen Honig erst, wenn die Bienen mehr eingelagert haben, als sie selbst benötigen. So bleibt jedem Volk genug Nahrung für den Winter.
@@ -143,19 +143,18 @@ const items: Array<AccordionItem> = [
 
         <template #eu-honey-body>
           <p>
-            Auf nahezu jedem Supermarkt- oder Discounter-Honig steht die Bezeichnung „Honig aus EU- und Nicht-EU-Ländern“. Dahinter verbirgt sich oft ein Blend aus Honigen verschiedenster Herkunft – teils aus mehreren Kontinenten gemischt, aufgeschmolzen und gefiltert.
+            Diese Angabe stand lange auf vielen Honigen im Supermarkt. Sie bedeutet, dass Honig aus mehreren Ländern gemischt wurde, verrät aber nicht, aus welchen.
           </p>
           <p class="font-medium text-highlighted">
-            Was das für Sie bedeutet:
+            Seit dem 14. Juni 2026 gilt eine neue Regel:
           </p>
           <ul class="list-disc space-y-1 pl-5.5">
-            <li>Kein nachvollziehbarer Ursprung – Sie wissen nicht, woher der Honig wirklich stammt</li>
-            <li>Stark erhitzte Verarbeitung kann Aromen und Inhaltsstoffe beeinträchtigen</li>
-            <li>Einheitlicher, wenig charakteristischer Geschmack</li>
-            <li>Kein direkter Bezug zu heimischen Bienen und Blüten</li>
+            <li>Auf neu abgefüllten Mischungen müssen die Herkunftsländer einzeln stehen</li>
+            <li>Sie sind nach Menge sortiert, grundsätzlich mit Prozentanteil</li>
+            <li>Früher abgefüllte Gläser dürfen mit dem alten Etikett verkauft werden</li>
           </ul>
           <p>
-            Im Gegensatz dazu erhalten Sie bei uns echten Honig aus der Region – vom Imker direkt, ohne Umwege.
+            Ein Blick aufs Etikett lohnt sich also. Unser Honig ist keine Mischung: Er stammt ausschließlich von unseren eigenen Bienen im Bayerischen Wald.
           </p>
           <a
             :href="sat1WarencheckUrl"

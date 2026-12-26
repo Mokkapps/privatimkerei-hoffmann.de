@@ -5,8 +5,8 @@ import { images } from '~/data/images'
 import siteMetadata from '~/siteMetadata'
 
 const sections = [
-  { id: 'principles', label: 'Über uns' },
   { id: 'products', label: 'Produkte' },
+  { id: 'principles', label: 'Über uns' },
   { id: 'knowledge', label: 'Wissenswertes' },
   { id: 'contact', label: 'Kontakt' },
 ] as const

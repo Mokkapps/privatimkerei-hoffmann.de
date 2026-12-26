@@ -6,6 +6,7 @@ const toast = useToast()
 async function copyEmail () {
   try {
     await navigator.clipboard.writeText(siteMetadata.email)
+    umTrackEvent('E-Mail kopiert')
     toast.add({ color: 'success', icon: 'i-heroicons-check-circle', title: 'E-Mail-Adresse kopiert' })
   }
   catch {
@@ -97,6 +98,7 @@ async function copyEmail () {
             <span class="text-[15px] text-forest-300">{{ location.district }}</span>
             <NuxtLink
               :to="googleMapsSearchUrl(location.mapsQuery)"
+              :data-location="location.locality"
               external
               target="_blank"
               class="mt-2.5 inline-flex items-center gap-2 justify-self-start font-semibold text-primary hover:underline hover:underline-offset-4"
