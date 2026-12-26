@@ -1,6 +1,3 @@
-import siteMetadata from '../siteMetadata'
-
-/** Pfade relativ zur TwicPics-Quelle (privatimkerei-hoffmann.de) */
 export const images = {
   bees: '/photos/flugloch.webp',
   gallery: {
@@ -9,23 +6,18 @@ export const images = {
     honigernte: '/photos/honigwabe.webp',
     imkerarbeit: '/photos/imkerarbeit.webp',
   },
-  honey: '/honey.jpg',
-  logo: '/logo-v2.1.png',
-  me: '/me.jpg',
+  honey: '/photos/honigglas.webp',
+  logo: '/logo.webp',
+  me: '/photos/renate.webp',
   products: {
-    bienenwachstuecher: 'produkt-bienenwachstuecher.webp',
+    bienenwachstuecher: '/photos/bienenwachstuecher.webp',
     honigCremig: '/photos/honig-cremig.webp',
     honigFluessig: '/photos/honig-fluessig.webp',
   },
-  regional: '/regional.jpg',
+  regional: '/photos/regional.webp',
   wissen: {
     bienen: '/photos/flugloch.webp',
     ernte: '/photos/honigwabe.webp',
-    konsistenz: 'wissen/wissen-konsistenz.webp',
-    lagerung: 'wissen/wissen-lagerung.webp',
+    konsistenz: '/photos/honig-konsistenz.webp',
   },
 } as const
-
-export function twicPicsUrl (path: string): string {
-  return `${siteMetadata.twicPicsBaseUrl}${path}`
-}

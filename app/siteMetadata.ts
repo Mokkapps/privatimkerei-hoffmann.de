@@ -50,7 +50,6 @@ const siteMetadata = {
   phoneDisplay: phone.replace('/', ' / '),
   phoneHref: `tel:${phone.replace(/\D/g, '')}`,
   title: 'Privatimkerei Hoffmann',
-  twicPicsBaseUrl: 'https://mokkapps.twic.pics/privatimkerei-hoffmann.de',
   url: 'https://privatimkerei-hoffmann.de',
 }
 
